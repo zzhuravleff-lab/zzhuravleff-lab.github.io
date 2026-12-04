@@ -1,0 +1,16 @@
+/* Точка входа. Порядок подключения слоёв ITCSS: от общего к частному. */
+@import url('01-settings.css');
+@import url('02-generic.css');
+@import url('03-elements.css');
+@import url('04-objects.css');
+@import url('components/header.css');
+@import url('components/button.css');
+@import url('components/cover.css');
+@import url('components/card.css');
+@import url('components/hero.css');
+@import url('components/form.css');
+@import url('components/article.css');
+@import url('components/release.css');
+@import url('components/editor.css');
+@import url('components/footer.css');
+@import url('06-utilities.css');

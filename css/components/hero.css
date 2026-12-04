@@ -1,0 +1,11 @@
+/* Компоненты главной страницы: c-hero и c-patch-list. */
+.c-hero__lead { display: flex; align-items: flex-end; min-height: 380px; padding: 1.2rem; border: 2px solid var(--color-line); border-radius: var(--radius); }
+.c-hero__panel { background: var(--color-surface); border: 2px solid var(--color-line); border-radius: var(--radius); padding: 1.3rem; max-width: 34rem; }
+.c-hero__title { font-size: clamp(1.4rem, 3.2vw, 2rem); }
+.c-hero__text { margin: .3rem 0 1rem; }
+.c-hero__meta { margin: 0 0 .6rem; }
+.c-patch-list { background: var(--color-surface); border: 2px solid var(--color-line); border-radius: var(--radius); padding: 1.2rem; }
+.c-patch-list__heading { font-size: 1.05rem; }
+.c-patch-list__item { display: grid; grid-template-columns: auto 1fr; column-gap: 1rem; padding: .8rem 0; border-top: 1px solid var(--color-soft); }
+.c-patch-list__ver { grid-row: span 2; align-self: center; font: 800 1.5rem var(--font-head); }
+@media (max-width: 860px) { .c-hero__lead { min-height: 300px; } }

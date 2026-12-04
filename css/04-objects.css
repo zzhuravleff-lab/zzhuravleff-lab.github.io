@@ -1,0 +1,10 @@
+/* Слой 4. Objects: безстилевые композиционные шаблоны (префикс o-). */
+.o-wrap { width: min(var(--wrap-width), 100% - 2rem); margin: 0 auto; padding: 2rem 0; }
+.o-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 1rem; }
+.o-grid--tiles { grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+.o-split { display: grid; grid-template-columns: 1.6fr 1fr; gap: 1.5rem; }
+.o-sidebar { display: grid; grid-template-columns: 200px 1fr; gap: 1.5rem; align-items: start; margin-bottom: 1rem; }
+@media (max-width: 860px) {
+  .o-split { grid-template-columns: 1fr; }
+  .o-sidebar { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,17 @@
+/* Компоненты: c-header (шапка), c-nav (меню), c-icon-btn (кнопки-иконки). */
+.c-header { background: var(--color-surface); border-bottom: 2px solid var(--color-line); position: sticky; top: 0; z-index: 20; }
+.c-header__inner { display: flex; align-items: center; gap: 1rem; width: min(var(--wrap-width), 100% - 2rem); margin: 0 auto; padding: .7rem 0; }
+.c-header__logo { font: 800 1.15rem var(--font-head); text-decoration: none; color: var(--color-ink); margin-right: auto; }
+.c-header__logo-mark { background: var(--color-accent); color: var(--color-on-accent); padding: 0 .35rem; margin-left: .15rem; border-radius: 2px; }
+.c-nav__list { display: flex; gap: .2rem; list-style: none; margin: 0; padding: 0; }
+.c-nav__link { display: block; padding: .4rem .8rem; text-decoration: none; font-weight: 600; color: var(--color-ink); }
+.c-nav__link:hover { box-shadow: inset 0 -4px var(--color-soft); }
+.c-nav__link--current { box-shadow: inset 0 -4px var(--color-accent); }
+.c-icon-btn { background: var(--color-surface); border: 2px solid var(--color-line); color: var(--color-ink); border-radius: var(--radius); width: 2.5rem; height: 2.5rem; cursor: pointer; font-size: 1.1rem; }
+.c-icon-btn--burger { display: none; }
+@media (max-width: 720px) {
+  .c-icon-btn--burger { display: block; }
+  .c-nav { position: absolute; left: 0; right: 0; top: 100%; background: var(--color-surface); border-bottom: 2px solid var(--color-line); display: none; }
+  .c-nav--open { display: block; }
+  .c-nav__list { flex-direction: column; padding: .5rem 1rem; }
+}

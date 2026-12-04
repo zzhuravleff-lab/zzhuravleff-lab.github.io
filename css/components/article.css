@@ -1,0 +1,6 @@
+/* Компоненты c-article (статья) и c-comment (комментарий). */
+.c-article { max-width: 760px; }
+.c-article__cover { height: 220px; margin-bottom: 1.2rem; }
+.c-article__text { font-size: 1.1rem; }
+.c-comment { background: var(--color-surface); border: 2px solid var(--color-line); border-radius: var(--radius); padding: .8rem 1rem; margin-bottom: .7rem; }
+.c-comment__text { margin: .3rem 0 0; }

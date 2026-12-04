@@ -1,0 +1,18 @@
+/* Компоненты: c-news-card, c-game-card, c-tag, c-empty. */
+.c-news-card { display: grid; grid-template-columns: 150px 1fr; gap: 1rem; background: var(--color-surface); border: 2px solid var(--color-line); border-radius: var(--radius); padding: .7rem; }
+.c-news-card__cover { min-height: 110px; }
+.c-news-card__body { display: flex; flex-direction: column; gap: .35rem; min-width: 0; }
+.c-news-card__title { margin: 0; }
+.c-news-card__link { color: var(--color-ink); text-decoration: none; }
+.c-news-card__link:hover { text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: var(--color-accent); }
+.c-news-card__text, .c-news-card__meta { margin: 0; }
+.c-meta { font-size: .85rem; color: var(--color-muted); }
+.c-tag { display: inline-block; background: var(--color-accent); color: var(--color-on-accent); border-radius: 2px; padding: 0 .45rem; margin-right: .5rem; font-weight: 600; font-size: .8rem; }
+.c-game-card { background: var(--color-surface); border: 2px solid var(--color-line); border-radius: var(--radius); padding: .7rem; display: flex; flex-direction: column; gap: .5rem; }
+.c-game-card__cover { min-height: 150px; }
+.c-game-card__title, .c-game-card__text, .c-game-card__meta { margin: 0; }
+.c-empty { grid-column: 1 / -1; background: var(--color-surface); border: 2px dashed var(--color-line); padding: 2rem; border-radius: var(--radius); text-align: center; }
+@media (max-width: 480px) {
+  .c-news-card { grid-template-columns: 1fr; }
+  .c-news-card__cover { min-height: 80px; }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Редактор — PatchNotes</title>
+<meta name="description" content="Демо-редактор контента PatchNotes">
+<script>try{var t=JSON.parse(localStorage.getItem('theme'))||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&amp;family=Unbounded:wght@600;800&amp;display=swap">
+<link rel="stylesheet" href="css/main.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body data-page="edit">
+<a class="u-skip-link" href="#main">К основному содержимому</a>
+<header class="c-header">
+<div class="c-header__inner">
+<a class="c-header__logo" href="index.html">Patch<b class="c-header__logo-mark">Notes</b></a>
+<nav class="c-nav" id="nav" aria-label="Основная навигация"><ul class="c-nav__list"><li class="c-nav__item"><a class="c-nav__link" href="index.html">Главная</a></li><li class="c-nav__item"><a class="c-nav__link" href="news.html">Новости</a></li><li class="c-nav__item"><a class="c-nav__link" href="updates.html">Обновления</a></li><li class="c-nav__item"><a class="c-nav__link" href="games.html">Игры</a></li><li class="c-nav__item"><a class="c-nav__link" href="about.html">О проекте</a></li></ul></nav>
+<button class="c-icon-btn" id="theme-toggle" type="button" aria-label="Сменить тему">◐</button>
+<button class="c-icon-btn c-icon-btn--burger" id="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">☰</button>
+</div>
+</header>
+<main id="main">
+<noscript><p class="o-wrap">Для работы сайта необходим включённый JavaScript.</p></noscript>
+<section class="o-wrap"><h1>Редактор</h1>
+<p class="u-muted">Демонстрационный редактор: данные хранятся только в этом браузере и не видны другим посетителям.</p>
+<div class="o-sidebar">
+<nav class="c-tabs" id="tabs" aria-label="Разделы редактора"></nav>
+<div class="c-pane">
+<div class="c-toolbar"><label class="u-visually-hidden" for="q">Поиск</label><input class="c-input c-toolbar__search" id="q" type="search" placeholder="Поиск по таблице"><button class="c-btn" id="add" type="button">Добавить</button></div>
+<div class="c-table" id="tbl" role="table" aria-label="Записи"></div>
+</div></div>
+<button class="c-btn c-btn--ghost" id="reset" type="button">Сбросить данные</button>
+<dialog class="c-dialog" id="dlg" aria-label="Форма записи"><form class="c-form c-form--wide" id="edit-form" novalidate></form></dialog>
+</section>
+</main>
+<footer class="c-footer"><div class="c-footer__inner"><span>© 2026 PatchNotes. Учебный проект, игры и события вымышлены.</span><span>Курсовая работа, РТУ МИРЭА. <a href="edit.html">Редактор</a></span></div></footer>
+<button class="c-btn c-btn--top" id="to-top" type="button" aria-label="Наверх" hidden>↑</button>
+</body>
+</html>

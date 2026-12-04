@@ -1,0 +1,5 @@
+/* Компонент c-release: раскрывающийся патчноут (<details>). */
+.c-release { background: var(--color-surface); border: 2px solid var(--color-line); border-radius: var(--radius); margin-bottom: .7rem; padding: .2rem 1rem; }
+.c-release[open] { box-shadow: 4px 4px 0 var(--color-line); }
+.c-release__summary { cursor: pointer; padding: .7rem 0; display: flex; flex-wrap: wrap; gap: .3rem 1rem; align-items: baseline; }
+.c-release__ver { font: 800 1.3rem var(--font-head); }

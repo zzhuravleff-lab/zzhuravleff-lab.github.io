@@ -1,0 +1,3 @@
+/* Компонент c-footer. */
+.c-footer { border-top: 2px solid var(--color-line); margin-top: 2rem; background: var(--color-surface); }
+.c-footer__inner { width: min(var(--wrap-width), 100% - 2rem); margin: 0 auto; padding: 1.3rem 0; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; color: var(--color-muted); }

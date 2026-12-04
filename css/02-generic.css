@@ -1,0 +1,5 @@
+/* Слой 2. Generic: сброс и нормализация, без привязки к классам. */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

@@ -1,0 +1,31 @@
+/* Слой 1. Settings: только CSS-переменные (дизайн-токены) и темы. */
+:root {
+  --color-bg: #F1F2F4;
+  --color-surface: #fff;
+  --color-ink: #14161F;
+  --color-muted: #5C6070;
+  --color-line: #14161F;
+  --color-soft: #D3D6DE;
+  --color-accent: #FFD23F;
+  --color-on-accent: #14161F;
+  --color-link: #2447E0;
+  --color-ok: #0B7A4B;
+  --color-error: #C62828;
+  --radius: 4px;
+  --wrap-width: 1180px;
+  --font-body: 'Golos Text', system-ui, sans-serif;
+  --font-head: Unbounded, 'Arial Black', sans-serif;
+  color-scheme: light;
+}
+[data-theme='dark'] {
+  --color-bg: #12141C;
+  --color-surface: #1B1E2A;
+  --color-ink: #EEF0F6;
+  --color-muted: #9CA1B5;
+  --color-line: #50567A;
+  --color-soft: #2A2F42;
+  --color-link: #8FA6FF;
+  --color-ok: #4FD08F;
+  --color-error: #FF8A80;
+  color-scheme: dark;
+}

@@ -1,0 +1,16 @@
+/* Компоненты редактора: c-tabs, c-pane, c-table, c-dialog. */
+.c-tabs { display: flex; flex-direction: column; gap: .4rem; }
+.c-tabs__btn { display: flex; justify-content: space-between; align-items: center; gap: .6rem; background: var(--color-surface); color: var(--color-ink); border: 2px solid var(--color-line); border-radius: var(--radius); padding: .55rem .8rem; font: 600 1rem var(--font-body); cursor: pointer; text-align: left; }
+.c-tabs__btn[aria-pressed='true'] { background: var(--color-accent); color: var(--color-on-accent); }
+.c-tabs__count { font-size: .8rem; background: var(--color-bg); color: var(--color-ink); border-radius: 99px; padding: 0 .55rem; }
+.c-pane { background: var(--color-surface); border: 2px solid var(--color-line); border-radius: var(--radius); padding: 1rem; min-width: 0; }
+.c-table__row { display: grid; grid-template-columns: var(--cols); gap: .8rem; align-items: center; padding: .6rem .2rem; border-bottom: 1px solid var(--color-soft); }
+.c-table__row--head { font-weight: 600; color: var(--color-muted); font-size: .85rem; }
+.c-table__cell { overflow-wrap: anywhere; }
+.c-table__actions { display: flex; gap: .4rem; justify-content: flex-end; }
+.c-dialog { width: min(560px, 100% - 2rem); max-height: 90vh; overflow: auto; background: var(--color-surface); color: var(--color-ink); border: 2px solid var(--color-line); border-radius: var(--radius); padding: 1.4rem; }
+@media (max-width: 860px) { .c-tabs { flex-direction: row; flex-wrap: wrap; } }
+@media (max-width: 720px) {
+  .c-table__row { grid-template-columns: 1fr auto; }
+  .c-table__cell--secondary { display: none; }
+}

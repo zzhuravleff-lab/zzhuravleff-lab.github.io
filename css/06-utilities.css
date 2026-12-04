@@ -1,0 +1,7 @@
+/* Слой 6. Utilities (trumps): однозначные вспомогательные классы, высший приоритет. */
+[hidden] { display: none !important; }
+.u-visually-hidden { position: absolute; left: -9999px; }
+.u-muted { color: var(--color-muted); }
+.u-center { text-align: center; }
+.u-skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 50; background: var(--color-accent); color: var(--color-on-accent); padding: .5rem 1rem; border-radius: var(--radius); }
+.u-skip-link:focus { top: .5rem; }

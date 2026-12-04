@@ -1,0 +1,9 @@
+/* Компонент c-cover: «обложка» игры. Узор — модификатор, цвета — переменные --cover-a/--cover-b. */
+.c-cover { position: relative; display: block; min-height: 100px; background-color: var(--cover-a, #444); border: 2px solid var(--color-line); border-radius: var(--radius); text-decoration: none; }
+.c-cover__label { position: absolute; left: .5rem; bottom: .5rem; background: #14161F; color: #fff; font: 600 .75rem var(--font-body); padding: .15rem .5rem; border-radius: 2px; }
+.c-cover--stripes { background-image: repeating-linear-gradient(45deg, var(--cover-a) 0 14px, var(--cover-b) 14px 28px); }
+.c-cover--dots { background: radial-gradient(var(--cover-b) 22%, transparent 24%) 0 0 / 20px 20px, var(--cover-a); }
+.c-cover--zigzag { background: linear-gradient(135deg, var(--cover-b) 25%, transparent 25%) -12px 0 / 24px 24px, linear-gradient(225deg, var(--cover-b) 25%, transparent 25%) -12px 0 / 24px 24px, var(--cover-a); }
+.c-cover--grid { background: linear-gradient(var(--cover-b) 2px, transparent 2px) 0 0 / 24px 24px, linear-gradient(90deg, var(--cover-b) 2px, transparent 2px) 0 0 / 24px 24px, var(--cover-a); }
+.c-cover--check { background: conic-gradient(var(--cover-b) 25%, var(--cover-a) 0 50%, var(--cover-b) 0 75%, var(--cover-a) 0) 0 0 / 32px 32px; }
+.c-cover--rings { background: repeating-radial-gradient(circle at 20% 80%, var(--cover-a) 0 12px, var(--cover-b) 12px 24px); }
